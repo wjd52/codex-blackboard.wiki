@@ -57,7 +57,7 @@ Solving
 Prefer to use the spreadsheet for data entry and solving. The spreadsheet is created from a template that includes a tab
 with a grid and a tab with some useful formulas--for example, converting between numbers and letters, and stripping
 special characters from a string. If several people want to work on a puzzle offline, leave a chat message so remote
-people know what's going on. Click the star on a message to save it.
+people know what's going on. Click the star on a message to save it. Please try and use the blackboard chat for text chat on a puzzle, but do feel free to use discord for voice if you want.
 
 Tags
 ----
