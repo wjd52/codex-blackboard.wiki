@@ -2,8 +2,8 @@ Logging In
 ==========
 The login screen contains the following fields:
 * Team Password (required): You should get this from wherever you got the URL for the blackboard site, whether that was
-  a classroom blackboard/whiteboard, a Slack channel, or a mailing list.
-* Nickname (required): This can be up to 20 characters.
+  a classroom blackboard/whiteboard, a Discord channel, or a mailing list.
+* Nickname (required): This can be up to 20 characters. Please note that you should use the same username each time you log in.
 * Real Name (optional): If you don't set this, your nickname will be shown with your chat messages instead.
 * Email Address (optional): This is used only to look up your [Gravatar](https://en.gravatar.com/). If you have one and
   want to use it, enter the address of your wordpress.com account here. If you want to make one, go there and create your
@@ -44,14 +44,6 @@ The bot has some just-for-fun plugins installed, like a meme generator. If you w
 blue display options box, next to the favorites and notifications options on the top blackboard page and in the header on
 other pages, contains a `Mute Bot Tomfoolery` option that will hide these.
 
-Quips
------
-Quips are funny things to say when we answer phone calls from HQ, so that they like us and don't delay our callbacks too
-much if we call in a bunch of wrong answers. Or just generally because the team running the hunt should have fun too. You
-can add a quip to the queue at the `/quips/new` route relative to the root of the blackboard, but the easier way is to ask
-the bot to do it. For example, `bot new quip Codex is my co-dump stat`. Whoever is manning the call-in queue will be given
-a selection of not-recently-used quips to choose from.
-
 The Puzzle Page
 ===============
 The default view for every puzzle is three panes: a Google Spreadsheet on the left, some puzzle info on the top right,
@@ -70,7 +62,7 @@ people know what's going on. Click the star on a message to save it.
 Tags
 ----
 Puzzles support tags, which are an arbitrary key-value store. Some keys are meaningful:
-* Answer: Don't set this directly. See "Answering" below.
+* Answer: **Don't set this directly.** See "Answering" below.
 * Link: The URL of the puzzle on the hunt site.
 * Status: Your current progress. This is displayed on the blackboard. If it starts with "Stuck", a call for help will be
   printed in the main chat room and the puzzle will be shaded yellow in the main table and in the status grid.
@@ -95,6 +87,8 @@ There is a dropdown menu in the puzzle info panel labeled `Mechanics` containing
 
 Answering
 ---------
+Our team's precise method for answering in MIT hunt is tbd, but please use the call-in queue on blackboard (below). For non-MIT hunts you should then feel free to enter the answer through the puzzle website. To repeat, please do enter the answer on blackboard, and mark correct/incorrect as appropriate once you've submitted it.
+
 Even though every puzzle page has a link to enter an answer on it, don't enter answers yourself. HQ calls back to confirm
 answers, and whoever is answering the phone needs to know that a callback is coming. Also, HQ may slow the speed of
 callbacks if the team is calling in too many wrong answers to discourage blind guessing. Instead use the call-in queue:
