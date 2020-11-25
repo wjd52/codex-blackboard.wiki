@@ -87,7 +87,7 @@ There is a dropdown menu in the puzzle info panel labeled `Mechanics` containing
 
 Answering
 ---------
-**Our team's precise method for answering in MIT hunt is tbd, but please use the call-in queue on blackboard (below). For non-MIT hunts you should then feel free to enter the answer through the puzzle website. To repeat, please do enter the answer on blackboard, and mark correct/incorrect as appropriate once you've submitted it.**
+**Our team's precise method for answering in MIT hunt is tbd, but please use the call-in queue on blackboard (below). For non-MIT hunts you should then feel free to enter the answer through the puzzle website. It is important you enter the answer on blackboard so that we can track guesses/answers there**
 
 Even though every puzzle page has a link to enter an answer on it, don't enter answers yourself. HQ calls back to confirm
 answers, and whoever is answering the phone needs to know that a callback is coming. Also, HQ may slow the speed of
