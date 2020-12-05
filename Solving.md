@@ -44,6 +44,12 @@ The bot has some just-for-fun plugins installed, like a meme generator. If you w
 blue display options box, next to the favorites and notifications options on the top blackboard page and in the header on
 other pages, contains a `Mute Bot Tomfoolery` option that will hide these.
 
+Other tips
+----------
+- You can hide solved metas (which keeps the page tidy) from the dropdown menu on the main page.
+- Compact Mode will hide some of the meta information (useful if there are puzzles feeding multiple metas
+- Hide Old Presence will remove some of the joining/leaving spam
+
 The Puzzle Page
 ===============
 The default view for every puzzle is three panes: a Google Spreadsheet on the left, some puzzle info on the top right,
